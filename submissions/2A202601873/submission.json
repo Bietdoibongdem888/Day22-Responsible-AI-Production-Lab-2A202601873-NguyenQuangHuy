@@ -99,7 +99,10 @@
       "rationale": "The Government portal records Vietnam AI Law 134/2025/QH15 as effective on 2026-03-01 and Personal Data Protection Law 91/2025/QH15 as effective on 2026-01-01. This discovery design has not yet mapped its exact processing, learner age context, cross-border vendor arrangements, retention, or implementing classifications, so counsel must confirm the applicable duties before any pilot.",
       "source_ids": [
         "SRC-01",
-        "SRC-02"
+        "SRC-02",
+        "SRC-10",
+        "SRC-11",
+        "SRC-12"
       ]
     },
     "eu": {
@@ -127,14 +130,15 @@
     "release_blockers": [
       "GAP-01: claim-level grounding and source-evidence evaluation is not yet complete",
       "GAP-02: learning-preservation and hint-first guardrail evaluation is not yet complete",
-      "GAP-03: Vietnam and EU legal/privacy classification is not yet signed",
-      "GAP-04: non-goal enforcement and scope-abuse tests are not yet evidenced",
+      "GAP-03: Vietnam AI/privacy classification and data map is not yet signed",
+      "GAP-04: EU AI Act/GDPR classification and privacy assessment is not yet signed",
+      "GAP-05: prohibited-scope enforcement and scope-abuse tests are not yet evidenced",
       "GAP-06: operational fallback, escalation, and pause rehearsal is not yet evidenced"
     ],
     "release_conditions": [
       "complete a pre-registered grounding and learning-outcome evaluation with subgroup reporting",
       "demonstrate hint-first behavior and unassisted delayed concept checks",
-      "obtain signed Vietnam/EU legal and privacy assessment before any pilot",
+      "obtain a signed Vietnam legal/privacy assessment and a separate EU AI Act/GDPR assessment before any pilot",
       "pass tests showing no path to official grading, admission, discipline, proctoring, or misconduct decisions",
       "rehearse fallback, educator escalation, incident logging, pause, and recovery with named owners"
     ],
